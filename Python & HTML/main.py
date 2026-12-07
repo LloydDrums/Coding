@@ -3,15 +3,28 @@
 
 """
 Website of recordings from 1927 with coding and some CSS/HTML stuff.
-    I wanted to get better at coding. I started coding two years ago, but it felt lots of fun to try and learn (mainly Python).
+    I started coding two years ago, but it felt lots of fun to try and learn (mainly Python).
         Quiet person, but when I am not busy with computer science (and whenever I can), I read a lot and play drums.
-        I made a site of recordings from the year 1927, just got into 1920s drumming.
     
     I used my knowledge of UI (user interface) & front-end development from my sophomore college water-monitoring research class for it.
-    I also rarely use AI except when needed.
+    I also rarely use AI except when I am stuck on something.
 
     I will do the coding first (with the csv import) and the CSS/web building (HyperText MarkupLanguage) afterwards
     I am not sure of what to with the unknown [00-00-1927] and/or dates like these [month-00-1927]
+
+    I made this coding project since I was listening to music and I was wondering how many recordings were made in 1927.
+        This project got me into 1920s drumming and its music.
+
+    Here's my analysis of 1920's dance band drumming (if anyone cares):
+    Most drummers used the snare drum and cymbal to keep time. 
+    Bass drum was in 2/4. Press rolls with drumsticks and brushwork (both on the snare) created a light 4/4 feel.
+    Cymbal, woodblock, and tom-tom were used as rhythmic fills and/or patterns whenever a drummer felt like using them. 
+    
+    Reading 1920s drum chart notation is simple. 
+    The charts were not meant to played as written, but it served as roadmaps to show where rhythms and breaks occured. 
+    
+    Overall, if you can keep a steady time feel, practice, read music, and add your own style (when needed).
+
 """
 
 # what I have so far
