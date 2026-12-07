@@ -24,7 +24,6 @@ Website of recordings from 1927 with coding and some CSS/HTML stuff.
     The charts were not meant to played as written, but it served as roadmaps to show where rhythms and breaks occured. 
     
     Overall, if you can keep a steady time feel, practice, read music, and add your own style (when needed).
-
 """
 
 # what I have so far
