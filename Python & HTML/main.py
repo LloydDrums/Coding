@@ -1,12 +1,12 @@
-# Project Started: May 3, 2026
-# Project End: Month Day, YYYY
+# Started Project: May 3, 2026
+# Ended Project: Month Day, YYYY
 
 """
 Website of recordings from 1927 with coding and some CSS/HTML stuff.
     I started coding two years ago, but it felt lots of fun to try and learn (mainly Python).
         Quiet person, but when I am not busy with computer science (and whenever I can), I read a lot and play drums.
     
-    I used my knowledge of UI (user interface) & front-end development from my sophomore college water-monitoring research class for it.
+    I used my knowledge of UI (user interface) & front-end development from my sophomore college water-monitoring research class.
     I also rarely use AI except when I am stuck on something.
 
     I will do the coding first (with the csv import) and the CSS/web building (HyperText MarkupLanguage) afterwards
@@ -15,7 +15,7 @@ Website of recordings from 1927 with coding and some CSS/HTML stuff.
     I made this coding project since I was listening to music and I was wondering how many recordings were made in 1927.
         This project got me into 1920s drumming and its music.
 
-    Here's my analysis of 1920's dance band drumming (if anyone cares):
+    Here's my analysis of 1920's dance band drumming (if anyone even cares):
     Most drummers used the snare drum and cymbal to keep time. 
     Bass drum was in 2/4. Press rolls with drumsticks and brushwork (both on the snare) created a light 4/4 feel.
     Cymbal, woodblock, and tom-tom were used as rhythmic fills and/or patterns whenever a drummer felt like using them. 
