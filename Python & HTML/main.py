@@ -20,7 +20,7 @@ Website of recordings from 1927 with coding and some CSS/HTML stuff.
     Bass drum was in 2/4. Press rolls with drumsticks and brushwork (both on the snare) created a light 4/4 feel.
     Cymbal, woodblock, and tom-tom were used as rhythmic fills and/or patterns whenever a drummer felt like using them. 
     
-    Reading 1920s drum chart notation is simple. 
+    Reading 1920s drum chart notation is simple (for the most part). 
     The charts were not meant to played as written, but it served as roadmaps to show where rhythms and breaks occured. 
     
     Overall, if you can keep a steady time feel, practice, read music, and add your own style (when needed).
