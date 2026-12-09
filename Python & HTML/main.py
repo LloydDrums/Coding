@@ -15,7 +15,7 @@ Website of recordings from 1927 with coding and some CSS/HTML stuff.
     I made this coding project since I was listening to music and I was wondering how many recordings were made in 1927.
         This project got me into 1920s drumming and its music.
 
-    Here's my analysis of 1920's dance band drumming (if anyone even cares):
+    This my analysis of 1920's dance band drumming (if anyone even cares) based on my listening/playing:
     Most drummers used the snare drum and cymbal to keep time. 
     Bass drum was in 2/4. Press rolls with drumsticks and brushwork (both on the snare) created a light 4/4 feel.
     Cymbal, woodblock, and tom-tom were used as rhythmic fills and/or patterns whenever a drummer felt like using them. 
