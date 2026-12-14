@@ -23,7 +23,7 @@ Website of recordings from 1927 with coding and some CSS/HTML stuff.
     Reading 1920s drum chart notation is simple (for the most part). 
     The charts were not meant to played as written, but it served as roadmaps to show where rhythms and breaks occured. 
     
-    Overall, if you can keep a steady time feel, practice, read music, and add your own style (when needed).
+    Overall, if you can keep a steady time feel, practice, read music, and add your own style (when needed) you'll be fine.
 """
 
 # what I have so far
